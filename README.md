@@ -1,4 +1,4 @@
-# The Ichigenkin
+# The Ichigenkin 一絃琴
 
 > [!NOTE]
 > Documenting the ichigenkin (一絃琴), the
