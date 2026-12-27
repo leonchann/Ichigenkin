@@ -17,3 +17,4 @@ Tradition links the instrument to the legends of Suma, and it was long loved by 
 ## Documentation
 - [Notation 紅袖譜](docs/en/notation.md)
 - [Tuning 調弦](docs/en/tuning.md)
+- [調弦 Tuning](docs/ja/tuning.md)
