@@ -15,6 +15,5 @@ It is played sitting on the floor, with the instrument resting on a low stand. T
 Tradition links the instrument to the legends of Suma, and it was long loved by monks and scholars. Today it is almost forgotten.
 
 ## Documentation
-
 - [Notation 紅袖譜](docs/en/notation.md)
 - [Tuning 調弦](docs/en/tuning.md)
