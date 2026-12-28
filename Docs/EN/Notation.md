@@ -26,7 +26,7 @@ Example of a refrain:
 
 ![](image_02.png)
 
-> [!NOTE]
+> [!WARNING]
 > The duration of notes in beats is still **experimental** in this version.
 
 ## The Twelve Ki (徽)
