@@ -20,13 +20,14 @@ The writing of the symbols follows a hierarchy similar to that of the guqin's ji
 2. **Left-hand gesture and ki number**, side by side and the same size (reference: 10 pt).
 3. **Right-hand gesture**, larger, because it carries more importance in the hierarchy (reference: 20 pt).
 
-![](Docs/image_01.png)
+![](Ichigenkin/Docs/image_01.png)
 
 Example of a refrain:
 
-![](Docs/image_02.png)
+![](Ichigenkin/Docs/image_02.png)
 
-> [!NOTE] The duration of notes in beats is still **experimental** in this version.
+> [!NOTE]
+> The duration of notes in beats is still **experimental** in this version.
 
 ## The Twelve Ki (徽)
 
@@ -78,7 +79,8 @@ Dai だい: the right hand plucks the string and the left hand presses it, rises
 
 Shō しょう: the right hand plucks the string and the left hand presses it, swaying in a rounded motion of half an inch up and down, very gently. The sound is _"like the lingering echo of a small ringing bell"_.
 
-> [!NOTE] Rising means sliding the pressed string toward the dragon's head, and falling means sliding toward the tail.
+> [!NOTE]
+> Rising means sliding the pressed string toward the dragon's head, and falling means sliding toward the tail.
 
 ### The Harmonic Chō (蝶)
 
