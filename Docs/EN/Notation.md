@@ -20,12 +20,6 @@ The writing of the symbols follows a hierarchy similar to that of the guqin's ji
 2. **Left-hand gesture and ki number**, side by side and the same size (reference: 10 pt).
 3. **Right-hand gesture**, larger, because it carries more importance in the hierarchy (reference: 20 pt).
 
-![](image_01.png)
-
-Example of a refrain:
-
-![](image_02.png)
-
 > [!WARNING]
 > The duration of notes in beats is still **experimental** in this version.
 
