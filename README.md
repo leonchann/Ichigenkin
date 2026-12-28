@@ -7,7 +7,7 @@
 > Help, feedback and community are welcome.
 
 ![Documentation](https://img.shields.io/badge/Project-Documentation-blue)
-![Language](https://img.shields.io/badge/Language-Japanese-red)
+![Language](https://img.shields.io/badge/Language-日本語-red)
 ![Traditional Music](https://img.shields.io/badge/Category-Traditional%20Music-blue)
 ![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-red)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
