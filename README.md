@@ -1,7 +1,7 @@
 # The Ichigenkin 一絃琴
 
 > [!TIP]
-> Help, feedback and community are welcome. Open an issue or share your thoughts: this project is for everyone who wants to keep the ichigenkin alive.
+> ちょっと変わった試みですが、よかったら一緒に育ててください。ご意見、大歓迎です！
 
 ![Documentation](https://img.shields.io/badge/Project-Documentation-blue)
 ![Language](https://img.shields.io/badge/Language-日本語-blue)
