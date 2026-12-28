@@ -1,6 +1,6 @@
 # The Ichigenkin 一絃琴
 
-> [!NOTE]
+> [!TIP]
 > Documenting the ichigenkin (一絃琴), the
 > one-string zither, and a open notation, made
 > to be easy to learn and free for everyone.
