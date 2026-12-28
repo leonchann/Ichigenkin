@@ -11,6 +11,7 @@
 ![Traditional Music](https://img.shields.io/badge/Category-Traditional%20Music-purple)
 ![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-brown)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Language](https://img.shields.io/badge/Language-English-blue)
 
 ## What is the ichigenkin?
 
