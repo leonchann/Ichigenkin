@@ -8,10 +8,10 @@
 
 ![Documentation](https://img.shields.io/badge/Project-Documentation-blue)
 ![Language](https://img.shields.io/badge/Language-Japanese-red)
-![Traditional Music](https://img.shields.io/badge/Category-Traditional%20Music-white)
-![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-yellow)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-![Language](https://img.shields.io/badge/Language-English-grey)
+![Traditional Music](https://img.shields.io/badge/Category-Traditional%20Music-blue)
+![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-red)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+![Language](https://img.shields.io/badge/Language-English-blue)
 
 ## What is the ichigenkin?
 
