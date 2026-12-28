@@ -6,6 +6,12 @@
 > to be easy to learn and free for everyone.
 > Help, feedback and community are welcome.
 
+![Documentation](https://img.shields.io/badge/Project-Documentation-blue)
+![Language](https://img.shields.io/badge/Language-Japanese-red)
+![Traditional Music](https://img.shields.io/badge/Category-Traditional%20Music-purple)
+![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-brown)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
 ## What is the ichigenkin?
 
 The ichigenkin is a rare Japanese zither with just one string. Its body is a long, narrow plank of wood, with twelve small markers set into the surface to show where to place the fingers. The string was traditionally made of raw silk.
