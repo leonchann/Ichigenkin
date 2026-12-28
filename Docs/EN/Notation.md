@@ -80,6 +80,9 @@ Shō しょう: the right hand plucks the string and the left hand presses it, s
 
 Chō ちょう: the left hand lightly touches the string at the point of the ki, the right hand plucks, and the left hand moves away immediately ("touch and lift"), producing the han'on. The touch is _"like a butterfly landing on water"_.
 
+> [!WARNING]
+> The harmonic is a experimental feature.
+
 ### The Tremolo Mizu and Sanzui (水 氵)
 
 Mizu みず: the right hand plucks by pulling and pushing the string rapidly.
