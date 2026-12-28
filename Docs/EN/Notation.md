@@ -1,6 +1,7 @@
 # 紅袖譜
 
 > くれないのそでふ · _Kurenai no Sode-fu_
+> 
 > _Notation of the Red Sleeves_
 
 The 紅袖譜 notation uses characters and radicals to represent the gestures of the hands. Some characters appear in a **reduced** form, using one of the radicals that compose them: 押, for example, is written with the radical 扌.
