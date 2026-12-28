@@ -1,10 +1,7 @@
 # The Ichigenkin 一絃琴
 
 > [!TIP]
-> Documenting the ichigenkin (一絃琴), the
-> one-string zither, and a open notation, made
-> to be easy to learn and free for everyone.
-> Help, feedback and community are welcome.
+> Help, feedback and community are welcome. Open an issue or share your thoughts: this project is for everyone who wants to keep the ichigenkin alive.
 
 ![Documentation](https://img.shields.io/badge/Project-Documentation-blue)
 ![Language](https://img.shields.io/badge/Language-日本語-blue)
