@@ -7,11 +7,11 @@
 > Help, feedback and community are welcome.
 
 ![Documentation](https://img.shields.io/badge/Project-Documentation-blue)
-![Language](https://img.shields.io/badge/Language-日本語-green)
+![Language](https://img.shields.io/badge/Language-日本語-blue)
 ![Traditional Music](https://img.shields.io/badge/Category-Traditional%20Music-blue)
-![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-green)
+![Instrument](https://img.shields.io/badge/Instrument-Ichigenkin-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
-![Language](https://img.shields.io/badge/Language-English-green)
+![Language](https://img.shields.io/badge/Language-English-blue)
 
 ## What is the ichigenkin?
 
